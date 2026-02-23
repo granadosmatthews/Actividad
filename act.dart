@@ -12,4 +12,10 @@ void main (){
 
      print ("ingrese su segundo apellido:");
     string ape2 = stdin.readlineSync()!;
+
+     print ("ingrese su edad:");
+    string edad = stdin.readlineSync()!;
+
+     print ("ingrese su año de nacimiento:");
+    string año = stdin.readlineSync()!;
 }
