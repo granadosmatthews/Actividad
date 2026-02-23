@@ -19,5 +19,5 @@ void main (){
      print ("ingrese su año de nacimiento:");
     string año = stdin.readlineSync()!;
 
-    print("Datos ingresados  nombre completo:  $nom1 $nom2 $ape1 $ape2 ")
+    print("Datos ingresados  nombre completo:  $nom1 $nom2 $ape1 $ape2 Edad: $edad Año de nacimiento: $año ");
 }
