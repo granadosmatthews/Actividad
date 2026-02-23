@@ -6,3 +6,9 @@ nom2 = input()
 
 print("Ingrese su primer apellido: ")
 ape1 = input()
+
+print("Ingrese su segundo apellido: ")
+ape2 = input()
+
+print("Ingrese su edad ")
+edad = input()
