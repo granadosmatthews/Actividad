@@ -12,3 +12,9 @@ ape2 = input()
 
 print("Ingrese su edad ")
 edad = input()
+
+print("Ingrese su año de nacimniento: ")
+año = input()
+
+print (f"Datos ingresados por el usuario nombre completo: {nom1} {nom2}")
+       
